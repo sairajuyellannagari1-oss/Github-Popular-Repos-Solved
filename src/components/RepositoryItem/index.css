@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.avatar-img {
+  height: 200px;
+  width: 200px;
+}
+.hhhhhh {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 150px;
+}
+.item{
+ height: 300px;
+ width: 250px;
+ margin: 25px;
+} 
